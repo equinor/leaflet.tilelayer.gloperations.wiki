@@ -27,3 +27,7 @@ Try it out [here](https://equinor.github.io/leaflet.tilelayer.gloperations/). Yo
 
 Caveats:
 - Not working properly on mobile devices at the moment.
+
+### Attribution
+
+Based on [Leaflet.TileLayer.GLColorScale](https://github.com/ihmeuw/leaflet.tilelayer.glcolorscale) from [IHME](http://www.healthdata.org/). Read their [article](https://github.com/ihmeuw/leaflet.tilelayer.glcolorscale/blob/master/article/article.md) for the background of their plugin.
