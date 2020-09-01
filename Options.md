@@ -1,5 +1,3 @@
-## Options
-
 This TileLayer accepts all the same options as `Leaflet.GridLayer` and `Leaflet.TileLayer`. It also accepts these additional options:
 
 | Option              | Type            | Default   | Description |
