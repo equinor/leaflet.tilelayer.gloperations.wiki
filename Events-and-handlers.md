@@ -1,5 +1,3 @@
-## Events and handlers
-
 You can register handler functions for some events by passing them as properties on the `Options` object when the component is created. Note that this is a bit different from the way handlers are registered on typical Leaflet components. The following table shows the mapping of `Options` properties to corresponding events:
 
 | Property      | Event       |
