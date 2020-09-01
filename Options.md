@@ -70,4 +70,4 @@ This TileLayer accepts all the same options as `Leaflet.GridLayer` and `Leaflet.
 | contourBathyShadowColor           | String      | '#4e5c66' | Shadow color for bathymetric tint illuminated lines
 | contourBathyHighlightColor        | String      | 'rgba(224, 242, 255, .5)'| Highlight color for bathymetric tint illuminated lines
 
-See [Events and handlers](#events-and-handlers) for a list of callbacks that can be passed as `Options` properties.
+See [Events and handlers](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Events-and-handlers) for a list of callbacks that can be passed as `Options` properties.
