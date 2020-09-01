@@ -24,3 +24,6 @@ Try it out [here](https://equinor.github.io/leaflet.tilelayer.gloperations/). Yo
   - Illuminated lines
   - Hypsometric and bathymetric tint
   - Smooth input data with WebGL
+
+Caveats:
+- Not working properly on mobile devices at the moment.
