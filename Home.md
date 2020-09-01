@@ -1,6 +1,4 @@
-# Leaflet.TileLayer.GLOperations
-### Custom Leaflet TileLayer using WebGL to do operations on floating-point pixels
-
+**Leaflet.TileLayer.GLOperations** is a custom Leaflet TileLayer using WebGL to do operations on floating-point pixels.
 
 ## Demo
 
