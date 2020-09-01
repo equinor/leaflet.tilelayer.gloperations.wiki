@@ -1,6 +1,6 @@
 * [Home](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Home)
 * [Installation](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Installation)
-* [Tile format](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Tile-format)
+* [Tiles](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Tiles)
 * [Usage](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Usage)
   * [Colormaps](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Colormaps)
   * [Options](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Options)
