@@ -1,5 +1,3 @@
-## Colormaps
-
 Two types of colormaps are supported:
 * Color scales: interpolates between the specified colors. Is very flexible and can be used to make a linear or logarithmic scale, or more custom scales.
 * Sentinel values: Only colors specified values. No interpolation between.
