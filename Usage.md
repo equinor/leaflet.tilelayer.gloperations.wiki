@@ -1,5 +1,3 @@
-### Usage
-
 ```javascript
 const map = L.map('map').setView([0, 0], 5);
 
