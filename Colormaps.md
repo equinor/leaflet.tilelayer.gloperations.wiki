@@ -17,7 +17,7 @@ const tileLayer = new GLOperations({ colorScale, /* ... */ });
 
 This tells the renderer to color pixels with value 0 (or less) red and value 1 (or greater) blue. Pixels with values between 0 and 1 will get a blend of red and blue, because colors are linearly interpolated between each pair of adjacent stops. You can have as few as two or as many as `colorscaleMaxLength` color stops in a color scale.
 
-Colors can be specified with rgb format, hex format or set to transparent. Can mix the formats, e.g.:
+Colors can be specified with rgb format, hex format or set to transparent. Formats can be mixed. Offsets need to be increasing, but otherwise can be set as required. Example:
 ```javascript
 const colorScale = [
   { offset: 0, color: 'transparent'},
@@ -30,7 +30,7 @@ const colorScale = [
 
 ## Sentinel values
 
-In addition to color scales, it's possible to specify one or more "sentinel values," which map discrete values to colors. The format for specifying sentinel values is the same as that for color stops (except that the `label` property is required for sentinel values but optional for color stops). Let's change the above example just a little:
+In addition to color scales it is possible to specify one or more "sentinel values", which map discrete values to colors. The format for specifying sentinel values is the same as that for color scales (except that the `label` property is required for sentinel values). Example:
 
 ```javascript
 const sentinelValues = [
