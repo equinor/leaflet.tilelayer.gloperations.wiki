@@ -13,8 +13,6 @@ const tileLayer = new GLOperations({
   nodataValue: -999999,
 }).addTo(map);
 
-// ... some time later
-
-// Update the tile layer.
+// ... some time later update the tile layer:
 tileLayer.updateOptions({ url: 'https://{s}.my-other-tile-url.org/{z}/{x}/{y}.png' });
 ```
