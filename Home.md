@@ -2,7 +2,7 @@
   <img width="645px" src="./images/gloperations_logo.png">
 <p>
 
-**Leaflet.TileLayer.GLOperations** is a custom Leaflet TileLayer using WebGL to do operations on floating-point pixels.
+**Leaflet.TileLayer.GLOperations** is a custom Leaflet TileLayer using WebGL to do operations on and colorize floating-point pixels.
 
 ## Demo
 
