@@ -1,6 +1,6 @@
 ## GLOperations
 <p align="center">
-<img width="120px" src="./images/gloperations_logo.png">
+<img width="320px" src="./images/gloperations_logo.png">
 <p>
 
 * [Home](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Home)
