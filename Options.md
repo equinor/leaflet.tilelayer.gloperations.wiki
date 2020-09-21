@@ -45,6 +45,12 @@ This TileLayer accepts all the same options as `Leaflet.GridLayer` and `Leaflet.
 | hsPregenUrl             | String          | ''        | Url to pre-generated hillshading tiles
 | hsAdvValueScale        | Number          | 1.0       | Used to scale the tile values to change the hillshading effect (currently only used in adv.hs.)
 | hsAdvPixelScale        | Number \| string | 'auto'         | Used to calculate map units from pixel distance. Use 'auto' if your map is using a standard CRS. If using a custom CRS set to a number and the scale will be calculated by `hsPixelScale / (tileSize * 2**zoom)`
+| hsAdvSoftIterations    | Number           | 10         | Number of iterations for soft shadows
+| hsAdvAmbientIterations | Number           | 10         | Number of iterations for ambient lighting
+| hsAdvSunRadiusMultiplier | Number           | 100        | Increase sun radius to change effect of soft shadows
+| hsAdvFinalSoftMultiplier | Number           | 1.0      | Set the weight of soft shading when adding up final lighting.
+| hsAdvFinalAmbientMultiplier | Number        | 0.25     | Set the weight of ambient lighting when adding up final lighting.
+| hsAdvBaselayerUrl      | String         | ''       | Optionally merge the hillshading with tiles from a baselayer instead of coloring with the colormap
 | contourPane             | HTMLElement     | undefined | Leaflet pane containing the contour canvas. Required if using contours.
 | contourCanvas           | HTMLCanvasElement | undefined | Canvas to draw the contours on. Required if using contours.
 | contourType             | String          | 'none'    | none, lines or illuminated
