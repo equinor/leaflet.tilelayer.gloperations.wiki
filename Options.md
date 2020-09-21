@@ -43,6 +43,8 @@ This TileLayer accepts all the same options as `Leaflet.GridLayer` and `Leaflet.
 | hsSimpleAzimuth         | Number          | 315       | Sun direction in degrees
 | hsSimpleAltitude        | Number          | 70        | Sun altitude in degrees
 | hsPregenUrl             | String          | ''        | Url to pre-generated hillshading tiles
+| hsAdvValueScale        | Number          | 1.0       | Used to scale the tile values to change the hillshading effect (currently only used in adv.hs.)
+| hsAdvPixelScale        | Number \| string | 'auto'         | Used to calculate map units from pixel distance. Use 'auto' if your map is using a standard CRS. If using a custom CRS set to a number and the scale will be calculated by `hsPixelScale / (tileSize * 2**zoom)`
 | contourPane             | HTMLElement     | undefined | Leaflet pane containing the contour canvas. Required if using contours.
 | contourCanvas           | HTMLCanvasElement | undefined | Canvas to draw the contours on. Required if using contours.
 | contourType             | String          | 'none'    | none, lines or illuminated
