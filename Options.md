@@ -43,7 +43,7 @@ This TileLayer accepts all the same options as `Leaflet.GridLayer` and `Leaflet.
 | hsSimpleAzimuth         | Number          | 315       | Sun direction in degrees
 | hsSimpleAltitude        | Number          | 70        | Sun altitude in degrees
 | hsPregenUrl             | String          | ''        | Url to pre-generated hillshading tiles
-| hsAdvValueScale        | Number          | 1.0       | Used to scale the tile values to change the hillshading effect (currently only used in adv.hs.)
+| hsAdvValueScale        | Number          | 1.0       | Used to scale the tile values to change the hillshading effect (currently only used in adv.hs.). Also possible to give a different scale for each zoom level by using an object, e.g. `hsValueScale: {0: 0.25, 1: 0.50, 2: 1.00, 3: 2.00}`
 | hsAdvPixelScale        | Number \| string | 'auto'         | Used to calculate map units from pixel distance. Use 'auto' if your map is using a standard CRS. If using a custom CRS set to a number and the scale will be calculated by `hsPixelScale / (tileSize * 2**zoom)`
 | hsAdvSoftIterations    | Number           | 10         | Number of iterations for soft shadows
 | hsAdvAmbientIterations | Number           | 10         | Number of iterations for ambient lighting
