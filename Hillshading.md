@@ -16,7 +16,16 @@ Apply existing hillshading tiles. To enable set:
 ## Advanced hillshading
 Advanced hillshading is based on this [excellent article](https://wwwtyro.net/2019/03/21/advanced-map-shading.html) from Rye Terrell. It requires heavy ray tracing computations, and if you increase the iterations too much it will crash. The limit will depend on your device. Luckily if your tiles have ok resolution you do not need that many iterations to make it look good.
 
-
+As it can take a while to calculate this hillshading (depending on number of iterations) leaflet will fire an event you can listen to: `calcHsAdvanced`. The event has a `status` property which is `true` when in progress and `false` if finished. E.g. to use:
+```javascript
+map.on("calcHsAdvanced", function(data) {
+    if (data.status) {
+        console.log("Calculating hillshading...")
+    } else {
+        console.log("Calculating hillshading...done")
+    }
+});
+```
 
 ## Caveats
 - Hillshading is currently only implemented with glOperation="none"
