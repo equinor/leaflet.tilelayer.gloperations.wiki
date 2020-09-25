@@ -11,7 +11,7 @@ Caveats:
 - Have to merge active tiles to a single canvas and is not using WebGL to draw the contours. Hence the contour option is quite slow to use.
 - Contours are currently only implemented with `glOperation: 'none'`
 - Index interval needs to be a multiple of countour interval.
-- Labels are only implemented for contourType='lines'
+- Labels are only implemented for `contourType: 'lines'`
 
 As it takes a while to update the contours leaflet will fire an event you can listen to: `contourDrawing`. The event has a `status` property which is `true` when in progress and `false` if finished. E.g. to use:
 ```javascript
