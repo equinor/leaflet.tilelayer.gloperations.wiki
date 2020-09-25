@@ -13,8 +13,8 @@
   * [Updating options](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Updating-options)
   * [Preloading tiles](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Preloading-tiles)
 * Features
-  * [Difference operation](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Difference-operation)
-  * [Multiple layers operation](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Multiple-layers-operation)
   * [Hillshading](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Hillshading)
   * [Contours](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Contours)
   * [Transitions](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Transitions)
+  * [Difference operation](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Difference-operation)
+  * [Multiple layers operation](https://github.com/equinor/leaflet.tilelayer.gloperations/wiki/Multiple-layers-operation)
