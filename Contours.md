@@ -9,7 +9,7 @@ Can optionally smooth the input data with WebGL. Can set the size of the convolu
 Caveats:
 - Currently only working properly with noDataValue=default (-999999)
 - Have to merge active tiles to a single canvas and is not using WebGL to draw the contours. Hence the contour option is quite slow to use.
-- Contours are currently only implemented with glOperation="none"
+- Contours are currently only implemented with `glOperation: 'none'`
 - Index interval needs to be a multiple of countour interval.
 - Labels are only implemented for contourType='lines'
 
