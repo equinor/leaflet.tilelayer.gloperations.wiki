@@ -1,6 +1,6 @@
 # Tile format
 
-PNG files are used as an interchange format for getting floating-point raster data to the browser, primarily because it seems to be the most common format for raster data on map tile servers. Two tile formats are currently supported
+PNG files are used as an interchange format for getting floating-point raster data to the browser, primarily because it seems to be the most common format for raster data on map tile servers. Two tile formats are currently supported.
 
 ### DEM format
 [DEM](https://en.wikipedia.org/wiki/Digital_elevation_model) tiles encode elevation data into the RGBA channels (or more abstractly the 32 bits) of each pixel in a PNG file. To use DEM format set `tileFormat: dem`.
