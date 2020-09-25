@@ -4,7 +4,7 @@ You can optionally preload a tile set in the background by supplying its URL as 
 const firstUrl = 'https://{s}.my-tile-url.org/{z}/{x}/{y}.png';
 const nextUrl = 'https://{s}.my-other-tile-url.org/{z}/{x}/{y}.png';
 
-const tileLayer = new GLOperations({
+const tilelayer = new GLOperations({
   url: firstUrl,
   preloadUrl: nextUrl,
 
@@ -21,7 +21,7 @@ const tileLayer = new GLOperations({
 }).addTo(map);
 
 // ... some time later, after tiles from `nextUrl` have loaded, we switch to the preloaded tile set
-tileLayer.updateOptions({
+tilelayer.updateOptions({
   url: nextUrl,
   // ... other options
 });
