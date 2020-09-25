@@ -18,7 +18,7 @@ It is possible to return values from extra layers. Set the property `extraPixelL
 
 Here's an example of registering a handler for the the `click` event:
 ```javascript
-const tileLayer = new GLOperations({
+const tilelayer = new GLOperations({
   // ...
   onclick: ({ pixelValues }) => {
     if (pixelValues.pixelValue === undefined) {
