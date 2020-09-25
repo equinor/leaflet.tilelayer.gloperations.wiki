@@ -16,7 +16,7 @@ Apply existing hillshading tiles. To enable set:
 ```javascript
 tilelayer.updateOptions({
   hillshadeType: 'pregen'
-  hsPregenUrl: ...
+  hsPregenUrl: '...'
 })
 ```
 
