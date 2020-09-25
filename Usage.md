@@ -1,4 +1,4 @@
-Example:
+A minimal xample:
 ```javascript
 const map = L.map('map').setView([0, 0], 5);
 
@@ -16,3 +16,5 @@ const tilelayer = new GLOperations({
 // ... some time later update the tile layer:
 tilelayer.updateOptions({ url: 'https://{s}.my-other-tile-url.org/{z}/{x}/{y}.png' });
 ```
+
+See the subsites for how to use the options/features available.
