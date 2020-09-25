@@ -48,5 +48,5 @@ map.on("calcHsAdvanced", function(data) {
 ```
 
 ## Caveats
-- Hillshading is currently only implemented with glOperation="none"
+- Hillshading is currently only implemented with `glOperation: 'none'`
 - Currently advanced hillshading relies on WebGL writing to float textures, which is not supported on all devices (iPhones not working). A workaround is available, but not implemented.
