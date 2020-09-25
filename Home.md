@@ -24,8 +24,6 @@ Try it out [here](https://equinor.github.io/leaflet.tilelayer.gloperations/). Yo
   - Analysis of multiple tile layers (supports 1-6 layers currently). Filter values and use a multiplier for each layer.
   - Return pixel values for both input and result layers
 
-Caveats:
-- Not working properly on mobile devices at the moment.
 
 ### Attribution
 
