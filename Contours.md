@@ -1,4 +1,6 @@
-Experimental feature. Can set the contour interval and show as simple or illuminated lines. Index interval with different thickness can be set and optionally add labels.
+Experimental feature. WebGL is not used for calculating or drawing the contours (only for optionally smoothing the data). As a result this is much slower than the other available features.
+
+Can set the contour interval and show as simple or illuminated lines. Index interval with different thickness can be set and optionally add labels.
 
 Hypsometric tint can be applied for entire layer or above a certain depth (typically above sea level). Bathymetric tin can be applied below a certain depth (typically below sea level).
 
