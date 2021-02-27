@@ -10,7 +10,7 @@ To use DEM format set `tileFormat: dem`.
 ### Float32 format (default)
 Float32 is the default tile format and recommended if you are producing your own custom tiles. Given access to the binary pixel data, producing these tiles is trivial. We just take a buffer full of 32-bit floats and hand that over to a PNG encoder, which assumes it's getting RGBA pixels. Compression is of course not as good when you abuse the format like this.
 
-Example of how to use python to encode an image:
+Example of how to use python to encode floats to a png:
 ```python
 import numpy as np
 from PIL import Image
