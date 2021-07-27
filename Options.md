@@ -12,6 +12,7 @@ This TileLayer accepts all the same options as `Leaflet.GridLayer` and `Leaflet.
 | transitions         | Boolean         | true      | whether to show pixel transitions when changing URL or color scales
 | transitionTimeMs    | Number          | 800       | duration of pixel transitions, in miliseconds
 | extraPixelLayers    | Number          | 0         | Return pixel value from extra layers. E.g. set to 1 and set operationUrlA to the extra tileLayer. (Does not work for diff and multiAnalyze) | glOperation      | String          | 'none'    | Options: none, diff, multi
+| glOperation         | String          | 'none'    | Options: none, diff or multi
 | multiLayers         | Number          | 0         | Set the number of tileLayers to use as input when using `glOperation=multi` (max 6)
 | operationUrlA       | String          | undefined | tile URL
 | operationUrlB       | String          | undefined | tile URL
