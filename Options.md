@@ -37,7 +37,7 @@ This TileLayer accepts all the same options as `Leaflet.GridLayer` and `Leaflet.
 | multiplierD         | Number          | 1         | Multiply the values of this tileLayer by this number when using `glOperation=multi`
 | multiplierE         | Number          | 1         | Multiply the values of this tileLayer by this number when using `glOperation=multi`
 | multiplierF         | Number          | 1         | Multiply the values of this tileLayer by this number when using `glOperation=multi`
-| hillshadeType       | String          | 'none'    | none, simple or pregen
+| hillshadeType       | String          | 'none'    | none, simple, advanced or pregen
 | hsSimpleZoomdelta       | Number          | 0         | Used to calculate map units from pixel distance
 | hsSimpleSlopescale      | Number          | 3.0       | Scale elevation to increase/decrease hillshading
 | hsSimpleAzimuth         | Number          | 315       | Sun direction in degrees
