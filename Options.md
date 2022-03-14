@@ -51,6 +51,8 @@ This TileLayer accepts all the same options as `Leaflet.GridLayer` and `Leaflet.
 | hsAdvSunRadiusMultiplier | Number           | 100        | Increase sun radius to change effect of soft shadows
 | hsAdvFinalSoftMultiplier | Number           | 1.0      | Set the weight of soft shading when adding up final lighting.
 | hsAdvFinalAmbientMultiplier | Number        | 0.25     | Set the weight of ambient lighting when adding up final lighting.
+| hsAdvSmoothInput       |  Boolean         | false      | Smooth hillshading input data
+| hsAdvSmoothInputKernel |  Number        | 3      | Convolution kernel size. E.g. a value of 3 will use a 3x3 matrix to average values around each
 | hsAdvBaselayerUrl      | String         | ''       | Optionally merge the hillshading with tiles from a baselayer instead of coloring with the colormap
 | contourPane             | HTMLElement     | undefined | Leaflet pane containing the contour canvas. Required if using contours.
 | contourCanvas           | HTMLCanvasElement | undefined | Canvas to draw the contours on. Required if using contours.
